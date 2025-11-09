@@ -1,0 +1,87 @@
+/* ================================
+   RESPONSIVE FIX (no Tailwind layer)
+   ================================ */
+
+/* === Tablet (768–1023px) === */
+@media (max-width: 1023px) {
+  .home-person {
+    transform: translate(-40px, -20px) !important;
+    width: 80% !important;
+  }
+
+  .home-ellipse {
+    transform: translate(-70px, 420px) !important;
+  }
+
+  .about-left {
+    transform: translate(-60px, -30px) !important;
+  }
+
+  .about-person {
+    width: 85% !important;
+  }
+
+  .contact-person {
+    transform: translate(60px, 0) !important;
+    width: 75% !important;
+  }
+
+  .works-grid {
+    gap: 30px !important;
+  }
+}
+
+/* === Mobile (≤767px) === */
+@media (max-width: 767px) {
+  section {
+    padding: 60px 20px !important;
+    text-align: center !important;
+  }
+
+  .home-person {
+    transform: translate(0, 0) !important;
+    width: 90% !important;
+  }
+
+  .home-ellipse {
+    transform: translate(0, 380px) !important;
+    width: 70% !important;
+  }
+
+  .curve-one,
+  .about-curve,
+  .about-icons,
+  .contact-mail {
+    display: none !important;
+  }
+
+  .about-left {
+    transform: none !important;
+    text-align: center !important;
+    margin: 0 auto !important;
+  }
+
+  .about-person {
+    width: 80% !important;
+  }
+
+  .works-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  .contact-person {
+    transform: none !important;
+    width: 80% !important;
+    margin: 0 auto !important;
+  }
+
+  footer {
+    padding: 40px 20px !important;
+  }
+
+  footer .flex {
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+  }
+}

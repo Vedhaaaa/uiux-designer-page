@@ -1,0 +1,16 @@
+/* src/index.css (Final Version) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* This is the specific beige color from the template: #EAE4DB */
+  background-color: #EAE4DB; 
+  font-family: 'Poppins', sans-serif;
+}

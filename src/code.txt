@@ -1,0 +1,79 @@
+import React from 'react';
+import { ArrowDown, Download } from 'lucide-react';
+import PersonOne from "../assets/person1.png";
+import Doodles from "../assets/doodles.png";
+import CurveOne from "../assets/curve1.png";
+import Ellipse from "../assets/Ellipse.png";
+
+export default function PortfolioHome() {
+  return (
+    <div className="relative w-full h-screen bg-[#222831] overflow-hidden">
+      {/* Frame 1 - Logo/Brand */}
+      <div className="absolute left-0 top-0 flex items-start px-12 lg:px-24 py-8 lg:py-12">
+        <h1 className="text-white text-xl lg:text-2xl font-bold tracking-wider">SaulDesign</h1>
+      </div>
+
+      {/* Frame 2 - Navigation */}
+      <div className="absolute right-0 top-0 flex items-start px-12 lg:px-24 py-8 lg:py-12 gap-6 lg:gap-12">
+        <button className="text-white hover:text-[#00ADB5] transition-colors text-sm lg:text-base font-medium">
+          Home
+        </button>
+        <button className="text-white hover:text-[#00ADB5] transition-colors text-sm lg:text-base font-medium">
+          About Me
+        </button>
+        <button className="text-white hover:text-[#00ADB5] transition-colors text-sm lg:text-base font-medium">
+          Contact
+        </button>
+      </div>
+
+      {/* Vector 187 - Curve Arrow */}
+      <div className="absolute left-[5%] top-[38%] w-[60px] lg:w-[90px] h-[150px] lg:h-[222px] opacity-20 hidden lg:block">
+        <img src={CurveOne} alt="" className="w-full h-full" style={{ transform: 'matrix(-0.98, 0.18, 0.15, 0.99, 0, 0)' }} />
+      </div>
+
+      {/* Frame 6 - Main Content (Title and Buttons) */}
+      <div className="absolute left-[8%] lg:left-[12.5%] top-[30%] lg:top-[33%] flex flex-col items-start gap-8 lg:gap-12 z-20">
+        {/* Title */}
+        <div>
+          <h2 className="text-white text-4xl md:text-5xl lg:text-6xl xl:text-[64px] font-bold leading-tight tracking-wide">
+            CREATIVE UI
+          </h2>
+          <h2 className="text-[#00ADB5] text-4xl md:text-5xl lg:text-6xl xl:text-[64px] font-bold leading-tight tracking-wide">
+            DESIGNER
+          </h2>
+        </div>
+
+        {/* Buttons */}
+        <div className="flex items-center gap-4 lg:gap-6">
+          <button className="bg-[#00ADB5] hover:bg-[#00969e] text-white px-6 lg:px-8 py-2 lg:py-3 rounded-full font-medium transition-colors text-sm lg:text-base">
+            Hire me
+          </button>
+          <button className="text-white hover:text-[#00ADB5] flex items-center gap-2 font-medium transition-colors text-sm lg:text-base">
+            Download CV
+            <Download size={18} />
+          </button>
+        </div>
+      </div>
+
+      {/* Doodles background */}
+      <div className="absolute right-[0%] lg:right-[10%] top-[20%] lg:top-[29%] w-[300px] md:w-[400px] lg:w-[514px] h-[300px] md:h-[400px] lg:h-[514px] opacity-50 lg:opacity-100">
+        <img src={Doodles} alt="" className="w-full h-full object-contain" />
+      </div>
+
+      {/* Person Image */}
+      <div className="absolute right-[8%] lg:right-[13%] top-[35%] lg:top-[47%] w-[250px] md:w-[320px] lg:w-[400px] h-[295px] md:h-[378px] lg:h-[473px] z-10">
+        <img src={PersonOne} alt="Designer" className="w-full h-full object-contain" />
+      </div>
+
+      {/* Ellipse 3 - Shadow under person */}
+      <div className="absolute right-[13%] lg:right-[15%] top-[71%] lg:top-[82%] w-[218px] md:w-[280px] lg:w-[348px] h-[17px] lg:h-[24px] z-5">
+        <img src={Ellipse} alt="" className="w-full h-full object-cover" />
+      </div>
+
+      {/* Down Arrow */}
+      <button className="absolute left-1/2 transform -translate-x-1/2 bottom-[8%] lg:bottom-[15%] w-[80px] lg:w-[96px] h-[70px] lg:h-[96px] bg-[#393E46]/75 backdrop-blur sqaure-2xl flex items-center justify-center hover:bg-[#393E46] transition-all">
+        <ArrowDown className="text-white" size={28} />
+      </button>
+    </div>
+  );
+}
